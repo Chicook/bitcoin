@@ -150,3 +150,5 @@ dist/
 /guix-build-*
 
 /ci/scratch/
+config.bat
+node_modules
